@@ -8,6 +8,7 @@
 ## Reglas de rutas
 * Todas las rutas deben ser definidas en el siguiente formato
 `Route::type('ruta/deseada', "App\Http\Controllers\NombreArchivo@metodo")->name('Nombre.Metodo');`
+donde type puede ser cualquier request tipo http(`GET`, `POST`, `PUT`, etc...).
 
 ## Reglas de modelos
 * Todos los modelos deben tener `getter()` y `setter()` para todos sus atributos.
