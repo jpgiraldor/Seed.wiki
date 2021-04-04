@@ -9,8 +9,9 @@
 * Todas las rutas deben ser definidas en el siguiente formato
 `Route::type('ruta/deseada', "App\Http\Controllers\NombreArchivo@metodo")->name('Nombre.Metodo');`
 
-Donde `type `puede ser cualquier request tipo http(`GET`, `POST`, `PUT`, etc...).
-
+ Donde `type `puede ser cualquier request tipo http(`GET`, `POST`, `PUT`, etc...).
+* Todas las rutas deben estar vinculadas a un controlador.
+* Un controlador no puede estar vinculado a dos rutas diferentes.
 ## Reglas de modelos
 * Todos los modelos deben tener `getter()` y `setter()` para todos sus atributos.
 * Todos los modelos deben tener el metodo `validate()`.
