@@ -6,8 +6,20 @@
 * Siempre que se deba enviar información a la vista se debe enviar en una variable llamada `$data`.
 
 ## Reglas de rutas
+* Todas las rutas deben ser definidas en el siguiente formato
+`Route::type('ruta/deseada', "App\Http\Controllers\NombreArchivo@metodo")->name('Nombre.Metodo');`
+
+## Reglas de modelos
 * Todos los modelos deben tener `getter()` y `setter()` para todos sus atributos.
 * Todos los modelos deben tener el metodo `validate()`.
 * Solo el método `validate()` puede guardar en la base de datos.
 * Todas las tablas de base de datos deben ser iniciadas de manera automática con `Migrations/`.
 * Al principio de todo archivo de controlador debe estar la etiqueta `<?php` y esta no se debe cerrar al final del archivo.
+
+## Reglas de vistas
+* Toda vista debe extener `layouts.app`.
+* Toda la lógica del archivo debe estar dentro de `@section`.
+* Si el archivo usa `@section` su última línea del archivo debe ser `@endsection`.
+* Solo debe tener lógica de `Blade`, `html` y `css`.
+* Todas las vistas deben ser `Blade`.
+* Nunca debe hacer texto quemado en el archivo, siempre debe ser con uso de lang.
