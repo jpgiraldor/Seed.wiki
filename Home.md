@@ -1,6 +1,6 @@
 
 
-**¿Qué es Seed_shop?**
+**¿Qué es Seed shop?**
 
 Seed_shop es una plataformas de ventas en línea para semillas de pasto de ganado.
 
