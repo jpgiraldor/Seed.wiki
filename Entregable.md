@@ -2,6 +2,7 @@
 Nombre del equipo: lambda
 
 ### 2. Modelo verbal definitivo
+El proyecto consiste inicialmente en una tienda de semillas para pasto de ganado. La tienda va a tener las funcionalidades principales de una tienda (creación de usuarios, comentarios, venta de semillas y demás). La propuesta innovadora que va a tener la tienda es un sistema de recomendaciones basado en la ubicación. Un cliente al momento de comprar una semilla puede ingresar la ubicación donde va a ser usada la semilla y según el clima, altura y demás factores, este recomendará algunas semillas que pueden ser buenas para la ubicación. 
 
 ### 3. Diagrama de clases
 ![](https://github.com/jpgiraldor/Seed/blob/main/class.png)
