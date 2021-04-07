@@ -8,3 +8,5 @@ Nombre del equipo: lambda
 https://app.diagrams.net/#G1A21OJh0F6j1AAHaS27HSLK8Wqw6Dii4f
 
 ### 4. Diagrama de arquitectura
+
+https://github.com/jpgiraldor/Seed/blob/main/architectura.png
