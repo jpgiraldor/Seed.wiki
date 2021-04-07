@@ -1,1 +1,5 @@
 pantallazo de las 3 secciones más importantes de la aplicación y colóquelas en esta página.
+
+![](https://github.com/jpgiraldor/Seed/blob/main/WhatsApp%20Image%202021-04-07%20at%2012.39.44%20AM.jpeg)
+![](https://github.com/jpgiraldor/Seed/blob/main/WhatsApp%20Image%202021-04-07%20at%2012.42.03%20AM.jpeg)
+![](https://github.com/jpgiraldor/Seed/blob/main/WhatsApp%20Image%202021-04-07%20at%2012.42.38%20AM.jpeg)
