@@ -1,1 +1,1 @@
-Pendiente poner aqui lo que vamos que linter vamo a usar y que reglas usa.
+php_codesniffer fue usado en este proyecto.
